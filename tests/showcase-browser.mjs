@@ -68,7 +68,7 @@ const tidy=async()=>{
     const w=document.documentElement.clientWidth;
     return {
       over:Math.max(document.documentElement.scrollWidth,document.body.scrollWidth)-w,
-      clipped:['.map-card','.buy-card','.notes','.benchmark','dialog','.top-inner','.questions','.itinerary','.step-body']
+      clipped:['.map-card','.buy-card','.notes','.benchmark','dialog','.top-inner','.questions','.itinerary','.step-body','.chart-controls','.chart-choices','.raw']
         .filter(s=>{const el=document.querySelector(s);return el&&el.clientWidth&&el.scrollWidth>el.clientWidth+1;}),
     };
   });
@@ -244,6 +244,15 @@ try{
   await tidy();
   await close();
   await click('Engineering');
+  await tidy();
+  // Narrow Linux system fonts differ from the Windows trial environment.
+  // Also check a wider text setting with the raw measurements expanded.
+  await $('.raw summary').click();
+  await $('.chart-choices').evaluate(el=>{el.style.letterSpacing='.07em';});
+  await click('A/V gap');
+  await click('Workspace');
+  await tidy();
+  await click('First motion');
   await tidy();
   await click('Store');
   await tidy();
