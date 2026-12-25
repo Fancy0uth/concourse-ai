@@ -74,6 +74,12 @@ const tidy=async()=>{
   });
   assert(geometry.over<=1,'Document wider than viewport by '+geometry.over);
   assert.deepEqual(geometry.clipped,[]);
+  const badLabels=await active.locator('.bar b').evaluateAll(labels=>labels.filter(label=>{
+    const bounds=label.getBoundingClientRect();
+    const chart=label.closest('.bar-pair').getBoundingClientRect();
+    return bounds.height>parseFloat(getComputedStyle(label).lineHeight)+1 || bounds.right>chart.right+1;
+  }).map(label=>label.textContent));
+  assert.deepEqual(badLabels,[],'Keep every chart value on one line inside its plot');
 };
 async function send(s){
   const input=active.getByLabel('向小岚提问',{exact:true});

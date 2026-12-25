@@ -272,7 +272,8 @@ main.wrap{padding-top:clamp(22px,3.1vh,36px)}
 .chart-row{display:grid;grid-template-columns:16% minmax(0,1fr);gap:14px;align-items:center;border-top:1px solid #e7edf3;padding:14px 0}
 .chart-row b{font-weight:630}
 .chart-row small{display:block;margin-top:4px;color:var(--muted)}
-.bar-pair{display:grid;gap:5px;padding-right:48px}
+.bar-pair{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;padding-right:52px}
+.bar b{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums}
 .bar{display:flex;align-items:center;gap:9px;font:520 14px/1.2 var(--digits);color:#53677c}
 .bar span{background:#b4c5dc;display:block;height:13px;flex-shrink:0;border-radius:0 5px 5px 0;transition:width .28s ease-out}
 .bar:last-child{color:var(--blue)}
@@ -412,7 +413,7 @@ main.wrap{padding-top:clamp(22px,3.1vh,36px)}
   .chart-controls select{padding:8px}
   .chart-choices button{padding-inline:8px;font-size:13px}
   .chart-row{grid-template-columns:82px minmax(0,1fr);gap:6px}
-  .bar-pair{padding-right:42px}
+  .bar-pair{padding-right:48px}
   .bar{font-size:13px;gap:6px}
   .benchmark,.notes{padding:20px 17px}
   .benchmark>p,.notes p{font-size:14px}
