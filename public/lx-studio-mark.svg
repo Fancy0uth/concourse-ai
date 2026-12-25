@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="540" viewBox="0 0 432 540">
+  <defs>
+    <radialGradient id="halo" cy=".38" r=".68">
+      <stop stop-color="#256554"/>
+      <stop offset="1" stop-color="#08251f"/>
+    </radialGradient>
+    <linearGradient id="sound" x1=".14" y1=".24" x2=".88" y2=".86">
+      <stop stop-color="#f5ffe4"/>
+      <stop offset="1" stop-color="#aef284"/>
+    </linearGradient>
+  </defs>
+  <rect width="432" height="540" fill="url(#halo)"/>
+  <g transform="translate(216 223)" fill="none" stroke="#adeacb">
+    <circle r="100" opacity=".24"/><circle r="121" opacity=".14"/><circle r="150" opacity=".08"/>
+    <path d="M-53-6v12M-27-31v62M0-16v32M27-48v96M53-20v40" stroke="url(#sound)" stroke-linecap="round" stroke-width="12"/>
+  </g>
+</svg>

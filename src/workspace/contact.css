@@ -1,0 +1,59 @@
+.lx-private {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: #f4f7f6;
+}
+.lx-private > section {
+  max-width: 530px;
+  width: 100%;
+}
+.lx-private h1 {
+  font-size: 22px;
+  font-weight: 650;
+}
+.lx .lx-consent {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  line-height: 1.65;
+  font-size: 14px;
+  font-weight: 400;
+}
+.lx .lx-consent input {
+  margin-top: 4px;
+  flex-shrink: 0;
+}
+.lx .lx-lead-row {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid #e1ebe6;
+  padding: 8px 8px 14px;
+  text-align: left;
+}
+.lx .lx-lead-row:hover {
+  background: #f3f8f7;
+}
+.lx-lead-row small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 650px) {
+  .lx .lx-lead-row {
+    grid-template-columns: 1fr auto;
+    padding-inline: 0;
+  }
+  .lx-lead-row > span:last-child {
+    grid-column: 1/-1;
+  }
+  .lx-lead-row > span:last-child small {
+    display: inline;
+    margin-left: 8px;
+  }
+  .lx-private {
+    padding: 12px;
+  }
+}

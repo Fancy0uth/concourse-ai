@@ -1,0 +1,426 @@
+{
+  "repo": "https://github.com/HumanAIGC/lite-avatar.git",
+  "commit": "5b7ec850945e03d56fb290b05fb68440c359fa86",
+  "sampleSha256": "d1c77b2df48b7fd7f19e6eef52bc5107e3131dd9777162faf2576f9451f69d7b",
+  "voicePack": {
+    "model": "model.onnx",
+    "path": "kokoro-multi-lang-v1_1.tar.bz2",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_1.tar.bz2",
+    "sha256": "b78e1ac42b852e839cceaafbe88f66806bf5860992d1d7b9a3f2ad1198427aed",
+    "bytes": 364855331,
+    "tree": "35627a76d52bb1c7dc45bb16f386ae6c400b7b0721c85fbe3238540967fa111e"
+  },
+  "selector": {
+    "name": "Qwen3-1.7B-Q8_0",
+    "file": "models/qwen3/Qwen3-1.7B-Q8_0.gguf",
+    "bytes": 1834426016,
+    "sha256": "061b54daade076b5d3362dac252678d17da8c68f07560be70818cace6590cb1a",
+    "urls": [
+      "https://modelscope.cn/models/Qwen/Qwen3-1.7B-GGUF/resolve/dc80e1956e7551cd4aa5309c914e767b69188639/Qwen3-1.7B-Q8_0.gguf",
+      "https://huggingface.co/Qwen/Qwen3-1.7B-GGUF/resolve/90862c4b9d2787eaed51d12237eafdfe7c5f6077/Qwen3-1.7B-Q8_0.gguf"
+    ],
+    "engine": {
+      "path": "llama-b13565",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13565/llama-b13565-bin-win-cpu-x64.zip",
+      "bytes": 27739596,
+      "sha256": "b04710b727a01a358d53fe5acc00db001967b2bc3db7b7821a4fac5e297c39ef",
+      "binaries": "d4a09ed30786dec1a4de28a9a3efa662425fefbbc0f64af4f1e8d51e6c3ec52b"
+    }
+  },
+  "cudaWheel": {
+    "path": "sherpa_onnx-2.0.4+cuda12.cudnn9-cp311-cp311-win_amd64.whl",
+    "url": "https://huggingface.co/csukuangfj2/sherpa-onnx-wheels/resolve/main/cuda/2.0.4/sherpa_onnx-2.0.4+cuda12.cudnn9-cp311-cp311-win_amd64.whl",
+    "bytes": 214654572,
+    "sha256": "228c5ab4e9eb62a2a2aefebecda4d073ce1f5fa6b32aa6c075a2e3d00c47593e"
+  },
+  "models": [
+    {
+      "path": "sherpa-onnx-x-asr-zipformer-transducer-zh-en-punct-int8-2026-06-03.tar.bz2",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-x-asr-zipformer-transducer-zh-en-punct-int8-2026-06-03.tar.bz2",
+      "sha256": "5d02c36d7b44e886b7c8f0d8e051f8713acab96c264bb6ef9e718be39a6a2224",
+      "bytes": 136396739,
+      "optional": "context"
+    },
+    {
+      "path": "paraformer-zh-2023-03-28/model.int8.onnx",
+      "url": "https://huggingface.co/csukuangfj/sherpa-onnx-paraformer-zh-2023-03-28/resolve/fe3e2bbfa0a0d3789b653c4b6cf3f87a5dbf2b94/model.int8.onnx",
+      "sha256": "9ada9127ca5b82320385ac12340eb8b05dee64fd45cf8cf593ec693826ec2fd7",
+      "bytes": 223385835,
+      "optional": "context"
+    },
+    {
+      "path": "paraformer-zh-2023-03-28/tokens.txt",
+      "url": "https://huggingface.co/csukuangfj/sherpa-onnx-paraformer-zh-2023-03-28/resolve/fe3e2bbfa0a0d3789b653c4b6cf3f87a5dbf2b94/tokens.txt",
+      "sha256": "59aba8873a2ed1e122c25fee421e25f283b63290efbde85c1f01a853d83cb6e6",
+      "bytes": 75756,
+      "optional": "context"
+    },
+    {
+      "path": "sherpa-onnx-zipformer-small-en-2023-06-26.tar.bz2",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-zipformer-small-en-2023-06-26.tar.bz2",
+      "sha256": "c8bff1091c26c49731cddbcd60ef18061142ea11523df1b73bf1b14451b9c15e",
+      "bytes": 112232184
+    },
+    {
+      "path": "model.pb",
+      "url": "https://modelscope.cn/models/HumanAIGC-Engineering/LiteAvatarGallery/resolve/master/lite_avatar_weights/model.pb",
+      "sha256": "5bba782a5e9196166233b9ab12ba04cadff9ef9212b4ff6153ed9290ff679025",
+      "bytes": 880502012
+    },
+    {
+      "path": "model_1.onnx",
+      "url": "https://modelscope.cn/models/HumanAIGC-Engineering/LiteAvatarGallery/resolve/master/lite_avatar_weights/model_1.onnx",
+      "sha256": "312f0213a23a1c17ecb66f9edf8413b8ef193c0d4d2f5f9dd6714a178492c34c",
+      "bytes": 184415825
+    },
+    {
+      "path": "vits-melo-tts-zh_en.tar.bz2",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-melo-tts-zh_en.tar.bz2",
+      "sha256": "e58351ed7149f290a54534538badd4077cdbe6fddc964b24d0bee870415d1514",
+      "bytes": 167006755
+    },
+    {
+      "path": "vits-melo-tts-en.tar.bz2",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-melo-tts-en.tar.bz2",
+      "sha256": "f87bc5752ea3ec34273a2cc0c5086854c18b6b89dfd0534b5248e86a14cedb5d",
+      "bytes": 162758237
+    },
+    {
+      "path": "silero_vad.onnx",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/silero_vad.onnx",
+      "sha256": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
+      "bytes": 643854
+    },
+    {
+      "path": "sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17.tar.bz2",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17.tar.bz2",
+      "sha256": "7d1efa2138a65b0b488df37f8b89e3d91a60676e416f515b952358d83dfd347e",
+      "bytes": 163002883
+    },
+    {
+      "path": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2",
+      "sha256": "82fa96f91c4ef8abaae3a14a3f4153facf88bed821d1f7331cec2700f432c427",
+      "bytes": 128774318,
+      "optional": "interpret"
+    },
+    {
+      "path": "bge-small-zh-v1.5/README.md",
+      "url": "https://huggingface.co/Xenova/bge-small-zh-v1.5/resolve/75c43b069aac4d136ba6bc1122f995fedcfd2781/README.md",
+      "sha256": "cb22054df1a98f7ee9d5b281d023e67c27cc316e1733baf03fc994d95c3048ab",
+      "bytes": 1057
+    },
+    {
+      "path": "bge-small-zh-v1.5/config.json",
+      "url": "https://huggingface.co/Xenova/bge-small-zh-v1.5/resolve/75c43b069aac4d136ba6bc1122f995fedcfd2781/config.json",
+      "sha256": "d4193ead3a810fd694fa8a31d7fc72fbaebc0668b603e398734bf2f6538ff42f",
+      "bytes": 716
+    },
+    {
+      "path": "bge-small-zh-v1.5/onnx/model_quantized.onnx",
+      "url": "https://huggingface.co/Xenova/bge-small-zh-v1.5/resolve/75c43b069aac4d136ba6bc1122f995fedcfd2781/onnx/model_quantized.onnx",
+      "sha256": "15b717c382bcb518ba457b93ea6850ede7f4f1cd8937454aa06972366cd19bcc",
+      "bytes": 24010842
+    },
+    {
+      "path": "bge-small-zh-v1.5/tokenizer.json",
+      "url": "https://huggingface.co/Xenova/bge-small-zh-v1.5/resolve/75c43b069aac4d136ba6bc1122f995fedcfd2781/tokenizer.json",
+      "sha256": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+      "bytes": 439125
+    },
+    {
+      "path": "bge-small-zh-v1.5/tokenizer_config.json",
+      "url": "https://huggingface.co/Xenova/bge-small-zh-v1.5/resolve/75c43b069aac4d136ba6bc1122f995fedcfd2781/tokenizer_config.json",
+      "sha256": "e6f3b96db926a37d4039995fbf5ad17de158dfb8f6343d607e4dbaad18d75f5a",
+      "bytes": 367
+    },
+    {
+      "path": "opus-mt-zh-en/README.md",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-zh-en/resolve/cf109095479db38d6df799875e34039d4938aaa6/README.md",
+      "sha256": "7f4b7f90672cd55b85b213bbe21f4b2d0c92327e885734b7e86b019feb145a6b",
+      "bytes": 3174
+    },
+    {
+      "path": "opus-mt-zh-en/config.json",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-zh-en/resolve/cf109095479db38d6df799875e34039d4938aaa6/config.json",
+      "sha256": "d84104da12fa90da59acf5f0ed30428e43cc92574ad4b9dfa88f29eeeb2b0eb0",
+      "bytes": 1394
+    },
+    {
+      "path": "opus-mt-zh-en/generation_config.json",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-zh-en/resolve/cf109095479db38d6df799875e34039d4938aaa6/generation_config.json",
+      "sha256": "81f06422302b9f4666f20c6f20f43b904e38ccce9326a208f82ff97c2c9699e5",
+      "bytes": 293
+    },
+    {
+      "path": "opus-mt-zh-en/pytorch_model.bin",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-zh-en/resolve/cf109095479db38d6df799875e34039d4938aaa6/pytorch_model.bin",
+      "sha256": "9d8ceb91d103ef89400c9d9d62328b4858743cf8924878aee3b8afc594242ce0",
+      "bytes": 312087009
+    },
+    {
+      "path": "opus-mt-zh-en/source.spm",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-zh-en/resolve/cf109095479db38d6df799875e34039d4938aaa6/source.spm",
+      "sha256": "e27a3a1b539f4959ec72ea60e453f49156289f95d4e6000b29332efc45616203",
+      "bytes": 804677
+    },
+    {
+      "path": "opus-mt-zh-en/target.spm",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-zh-en/resolve/cf109095479db38d6df799875e34039d4938aaa6/target.spm",
+      "sha256": "6a881f4717cd7265f53fea54fd3dc689c767c05338fac7a4590f3088cb2d7855",
+      "bytes": 806530
+    },
+    {
+      "path": "opus-mt-zh-en/tokenizer_config.json",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-zh-en/resolve/cf109095479db38d6df799875e34039d4938aaa6/tokenizer_config.json",
+      "sha256": "53cc7a6f05224f287476af4798d96b1b85da2edae60257e58633f092c7b5b823",
+      "bytes": 44
+    },
+    {
+      "path": "opus-mt-zh-en/vocab.json",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-zh-en/resolve/cf109095479db38d6df799875e34039d4938aaa6/vocab.json",
+      "sha256": "c0f79ee4c413ccb24cd808a0c727eec85b2130f23c82802cc1caeb07b5f0d458",
+      "bytes": 1617902
+    },
+    {
+      "path": "opus-mt-en-zh/README.md",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-en-zh/resolve/408d9bc410a388e1d9aef112a2daba955b945255/README.md",
+      "sha256": "83eee2a6598751f746a057e10d5c9dfd71d6b0cf0146f9e6c1bb3ebd6e90959b",
+      "bytes": 2670
+    },
+    {
+      "path": "opus-mt-en-zh/config.json",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-en-zh/resolve/408d9bc410a388e1d9aef112a2daba955b945255/config.json",
+      "sha256": "bcae8ed74fed77fb51c58462b62397fee6b1a1a34aece79183a0dd02ad329e71",
+      "bytes": 1403
+    },
+    {
+      "path": "opus-mt-en-zh/generation_config.json",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-en-zh/resolve/408d9bc410a388e1d9aef112a2daba955b945255/generation_config.json",
+      "sha256": "837839ed0534a27084f9b980fc33f47729052dd89cb26cca7ac830765ed30e49",
+      "bytes": 293
+    },
+    {
+      "path": "opus-mt-en-zh/pytorch_model.bin",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-en-zh/resolve/408d9bc410a388e1d9aef112a2daba955b945255/pytorch_model.bin",
+      "sha256": "69a1d6ec829cee349360b3b677ac0aa99a7d88822d1a6578370029efffdca3f5",
+      "bytes": 312087009
+    },
+    {
+      "path": "opus-mt-en-zh/source.spm",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-en-zh/resolve/408d9bc410a388e1d9aef112a2daba955b945255/source.spm",
+      "sha256": "5775ddc9e3ff2fae91554da56468ad35ff56edaba870fea74447bc7234bfdaa8",
+      "bytes": 806435
+    },
+    {
+      "path": "opus-mt-en-zh/target.spm",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-en-zh/resolve/408d9bc410a388e1d9aef112a2daba955b945255/target.spm",
+      "sha256": "81dc94efa84e4025ef38d25d5d07429fe41e3eb29d44003f1db6fe98487b0052",
+      "bytes": 804600
+    },
+    {
+      "path": "opus-mt-en-zh/tokenizer_config.json",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-en-zh/resolve/408d9bc410a388e1d9aef112a2daba955b945255/tokenizer_config.json",
+      "sha256": "5df181fba586b7cb37d429c13c4f96cb43fb11de7bb6489733d9eded32418179",
+      "bytes": 44
+    },
+    {
+      "path": "opus-mt-en-zh/vocab.json",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-en-zh/resolve/408d9bc410a388e1d9aef112a2daba955b945255/vocab.json",
+      "sha256": "f1832ca38f7aa158b9a944ff583e4901e6b37d9d4ad9241f03838e636e9cfb03",
+      "bytes": 1617791
+    },
+    {
+      "path": "selfie_multiclass_256x256.tflite",
+      "url": "https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/float32/1/selfie_multiclass_256x256.tflite",
+      "optional": "layers",
+      "sha256": "c6748b1253a99067ef71f7e26ca71096cd449baefa8f101900ea23016507e0e0",
+      "bytes": 16371837
+    },
+    {
+      "path": "pose_landmarker_full.task",
+      "url": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_full/float16/1/pose_landmarker_full.task",
+      "optional": "layers",
+      "sha256": "5134a3aad27a58b93da0088d431f366da362b44e3ccfbe3462b3827a839011b1",
+      "bytes": 9398198
+    },
+    {
+      "path": "pose_landmarker_lite.task",
+      "url": "https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task",
+      "sha256": "59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a",
+      "bytes": 5777746
+    },
+    {
+      "path": "mobilenet_v3_small.tflite",
+      "url": "https://storage.googleapis.com/mediapipe-models/image_embedder/mobilenet_v3_small/float32/1/mobilenet_v3_small.tflite",
+      "sha256": "bbbb4c51a55a53905af1daec995ca1aae355046f8839bb8c9f5ce9271394bc40",
+      "bytes": 4117670
+    },
+    {
+      "path": "face_landmarker.task",
+      "url": "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task",
+      "sha256": "64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff",
+      "bytes": 3758596
+    },
+    {
+      "path": "lam-audio/LICENSE",
+      "url": "https://huggingface.co/enconvo/avatar-lipsync-1-onnx/resolve/5a277a84d2662f541145327e05bbb486150367f6/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "bytes": 11358
+    },
+    {
+      "path": "lam-audio/NOTICE",
+      "url": "https://huggingface.co/enconvo/avatar-lipsync-1-onnx/resolve/5a277a84d2662f541145327e05bbb486150367f6/NOTICE",
+      "sha256": "530fe7f8d5c4b8edb342f537d9e60d2295fe7e8c3dfd667b199d8321393674a0",
+      "bytes": 762
+    },
+    {
+      "path": "lam-audio/README.md",
+      "url": "https://huggingface.co/enconvo/avatar-lipsync-1-onnx/resolve/5a277a84d2662f541145327e05bbb486150367f6/README.md",
+      "sha256": "1e43d0299741ce19b2cd16ced8e899c0beb5922fd85a27b7aaec990a2ae46cbc",
+      "bytes": 1223
+    },
+    {
+      "path": "lam-audio/lam-int8.onnx",
+      "url": "https://huggingface.co/enconvo/avatar-lipsync-1-onnx/resolve/5a277a84d2662f541145327e05bbb486150367f6/lam-int8.onnx",
+      "sha256": "45d9a0e29c3a77bc76c15dfbb42e182aa63dc5aaa7761e2e58144b9c26e15ecf",
+      "bytes": 146453457
+    }
+  ],
+  "extracted": {
+    "sherpa-onnx-x-asr-zipformer-transducer-zh-en-punct-int8-2026-06-03": {
+      "bpe.model": "f87a38025a5fdd1e4e9591f6a44bb81295097ce0b80df6f4ab9f44e52c64ca5f",
+      "decoder-epoch-99-avg-1.onnx": "72f47405d3c1033bebccbef82f90071e7b4ba3e71b9c986f2b74244b25723aed",
+      "encoder-epoch-99-avg-1.int8.onnx": "7f6aa62056efd8af9da13e0faa81cd3f284d2fb2e3b63de56fd2dfd3450910dc",
+      "joiner-epoch-99-avg-1.int8.onnx": "aedb7fa697b2ab43f20499826fff7c997eea7d67db77be97769aeeeb726e63b3",
+      "README.md": "5fb091fba6a4037bd86ac366463c8332d0449119982dd835041c73ae456cf8d6",
+      "test_onnx.py": "f8dbb885e1654f120d97fad7a98c40bf2c0cf4d8488bc21690b17bb3ba0c657f",
+      "test_wavs/0.wav": "7d93384ca14702cc584a7a33fe2fed92e89e708549161cb12ea38c916882103b",
+      "test_wavs/1.wav": "8bfb42c963e623ebab31b81ff4404867d07d3102507c87ac14577c4c61663b8c",
+      "test_wavs/2.wav": "20805bcc696b9b65f3357a2508a419d4f33b81006d47e1312e219b0fad934d1d",
+      "test_wavs/3.wav": "5851e31f3e8e5f741635da9466e19fccfbabd117ebcdc92db242c92483aee064",
+      "tokens.txt": "b818a60878b9aae978cbb8ad594acbd403d76d1af2e31ef4197c84e2dbdba27c"
+    },
+    "rapidocr": {
+      "ch_ppocr_mobile_v2.0_cls_mobile.onnx": "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c",
+      "PP-OCRv6_det_small.onnx": "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f",
+      "PP-OCRv6_rec_small.onnx": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884"
+    },
+    "sherpa-onnx-zipformer-small-en-2023-06-26": {
+      "decoder-epoch-99-avg-1.int8.onnx": "f462ab9189ba6f9b2658774e6bf3d651913de54a3833655dc5e093e2f5e4c2b6",
+      "decoder-epoch-99-avg-1.onnx": "1621a13eaa7f6fc52380f025ee2a6a05b56a87754ab5a0f4f580a3928f3467a2",
+      "encoder-epoch-99-avg-1.int8.onnx": "3a6ac78a31cc2c60ca8c1e2e2f43c878fbbcaf051ada4900e0a42ef8ba53d375",
+      "encoder-epoch-99-avg-1.onnx": "6d9e1e0907a950567705304e1c3f9d8e8fb8a16ff6017e4a7ba53493eaddd4aa",
+      "joiner-epoch-99-avg-1.int8.onnx": "6b183b6ec656e4d3ca6b86d0aeca992dac14df80aae6b416d7c068d0ff2bd4d7",
+      "joiner-epoch-99-avg-1.onnx": "8d77c92e2ca649e0a5d2b7d27276c65421b90c523d9318b73523276e7f6b3e0f",
+      "README.md": "491b4319e0f8fcb3297816d4feb85adc6d208e1c9f03b934fc8d057be977f589",
+      "tokens.txt": "49e3c2646595fd907228b3c6787069658f67b17377c60aeb8619c4551b2316fb"
+    },
+    "vits-melo-tts-zh_en": {
+      "date.fst": "eb8aa079ae3cb81d8f4404992f39d61a0cb990947512b5b8d1e54d1f6980e718",
+      "lexicon.txt": "7236884b02435ac5d10cf69b4be40a61b45aa676b5300f0e412f185748fee528",
+      "model.onnx": "bf30582eb1b012250a35b1a4a80e7dfbcf8485e7bb9de0d95efbbeef0e4ad86d",
+      "new_heteronym.fst": "ca14b2127e27baa571664e4bb791e143e7425f56a6bc29db08d74f97e6aa4e29",
+      "number.fst": "743f402181fcfebf76cc2f0546b71fa26476e626fbe4e460fb7b4c3a7a8bd5bd",
+      "phone.fst": "1ac2b6fa56b1442320c4de7db08353bab8963a2b57f365eebcdd3a2d3562f8d7",
+      "README.md": "ae6e44dead53dfdbd5b4a77106226f3118eb910222b46cb5533a3860773fc6c7",
+      "tokens.txt": "d18664a7e12bd7ea1022ddaf951e534e136815016c5a809d6b64156bffb4369d"
+    },
+    "vits-melo-tts-en": {
+      "lexicon.txt": "d9180223df27dc6addafbcc2a4236388ebd170d22df89ac7008a24448d37906b",
+      "model.onnx": "5f72fbbc4105b008de8141049c0535b7a99a527ddb80fcbc0c0ac8a046997544",
+      "README.md": "ae6e44dead53dfdbd5b4a77106226f3118eb910222b46cb5533a3860773fc6c7",
+      "tokens.txt": "96026b19956133d23b7048c0e75466d061f31dea4e848315689259876b531376"
+    },
+    "avatar": {
+      "preload/bg_video.mp4": "72fc5d242d7fd7837335d5b76d0e3df9250305ae281249404af7a8b206c0857f",
+      "preload/face_box.txt": "26e4ab5a60ce12295009961b45082a59e1117312583cda1adefc868a62681e06",
+      "preload/net.pth": "2bcdf689d20c9b5ef56c1e3fe2d641a1d8f661c6283cf5ce265e7ec721e9ad74",
+      "preload/net_decode.pt": "d1e799cd63d3804b6448054c930c9afc8b9c79fa38ed525ea9c6ca1ada512898",
+      "preload/net_encode.pt": "035e7ae58485d3b62053f6f237532a6e5d1347cf203bdb9a4821260bac0fd46e",
+      "preload/neutral_pose.npy": "facde273385a4027b6db1fb9cbd76bb911480d2a3a9b9735ce40f8cdf3eaebab",
+      "preload/ref_frames": "d97f2ce8e4b0de57367cf0e3473f6e8ba60e2b2071da908027d6e8ded5fc8245"
+    },
+    "sherpa-cu": {
+      "sherpa_onnx/lib/_sherpa_onnx.cp311-win_amd64.pyd": "ae3855d0973f6c9882bfe07522bf51337be970015da8bbd8f69775bc03a22f37",
+      "sherpa_onnx/lib/onnxruntime.dll": "3b46571d12a9567791a42a2b2967a79c4e2e957aacdba09a2ddb4fb391707baa",
+      "sherpa_onnx/lib/onnxruntime_providers_cuda.dll": "ce1c698cae708fd4ed9ab36eddf256213df40779d0806d20f32132c5d422da72",
+      "sherpa_onnx/lib/onnxruntime_providers_shared.dll": "1bcbad19d14bc8395c1422c752e9e4cdd79e316e2582cdcd767bb8f500cdae99",
+      "sherpa_onnx/lib/onnxruntime_providers_tensorrt.dll": "f22e863b26a69d30004ebb2157a06d9581fa593c74463b2991ba720a3be33608",
+      "sherpa_onnx/lib/sherpa-onnx-c-api.dll": "2ae8e69a9eb0f2eecf20f1f02d9f1e39b608eee12e07f49cb134a9346fb954c9",
+      "sherpa_onnx/lib/sherpa-onnx-cxx-api.dll": "6027dd0a4341b3e2796a54054b82c693af8b5eb1cab34e927951331c524ef548"
+    },
+    "sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17": {
+      "model.int8.onnx": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51",
+      "tokens.txt": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc"
+    },
+    "sherpa-onnx-supertonic-3-tts-int8-2026-05-11": {
+      "duration_predictor.int8.onnx": "c3eb91414d5ff8a7a239b7fe9e34e7e2bf8a8140d8375ffb14718b1c639325db",
+      "text_encoder.int8.onnx": "c7befd5ea8c3119769e8a6c1486c4edc6a3bc8365c67621c881bbb774b9902ff",
+      "tts.json": "42078d3aef1cd43ab43021f3c54f47d2d75ceb4e75f627f118890128b06a0d09",
+      "unicode_indexer.bin": "8402ca48e5189a8950138580b0fff64db6f072f24ac07cd54ba8b2fbb9883b30",
+      "vector_estimator.int8.onnx": "20cd86fa5c6effedfda0e7cffe5b0569ca401c440a0c3a1d72bf39286c0db3fd",
+      "vocoder.int8.onnx": "e923d60f53f95eb1ce235f1dc33ec56d9c057823c96fa6f8acf98f32b0da6152",
+      "voice.bin": "67d5209b0ee8ce6c74105ffbe12fe6a7628aea3b4ba2fcb308a4a67938a93ce8"
+    }
+  },
+  "vulkan": {
+    "path": "llama-vk-b13565",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13565/llama-b13565-bin-win-vulkan-x64.zip",
+    "bytes": 31121396,
+    "sha256": "141fe621d5164669c005e69847c32497a2e28096147ff9dd48277046f7eb0c3f",
+    "binaries": "f58d45f01cc34cd37b30c9c8f0130668f3253fc5ac5091dc627e3df09bef1c47"
+  },
+  "fastInterpreter": {
+    "name": "Hy-MT2-1.8B-Q4_K_M",
+    "file": "models/hy-mt2/Hy-MT2-1.8B-Q4_K_M.gguf",
+    "bytes": 1133080448,
+    "sha256": "dc5f44fcf1fa496ee7ad725982c0c8c553a4de00259b53af84c4b89fb0c06699",
+    "url": "https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF/resolve/6c541cd9ceb0f6ae60efb2c29fb597a498203db1/Hy-MT2-1.8B-Q4_K_M.gguf",
+    "license": {
+      "path": "LICENSE.txt",
+      "url": "https://huggingface.co/tencent/Hy-MT2-1.8B-GGUF/resolve/6c541cd9ceb0f6ae60efb2c29fb597a498203db1/LICENSE.txt",
+      "bytes": 11639,
+      "sha256": "a1d52d448f81c584a47c583e19dfab2d3851c7c84431b07baee093c1113ed114"
+    }
+  },
+  "interpreter": {
+    "name": "Qwen3.5-4B-Q8_0",
+    "file": "models/qwen3/Qwen3.5-4B-local-Q8_0.gguf",
+    "bytes": 4610577664,
+    "sha256": "fa0b314da976cd408cea466c9d9213ccec1f17c0fb0cfdfc02dce35c104ab1c0",
+    "source": "https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "weights": {
+      "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "config.json": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+      "merges.txt": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d",
+      "model.safetensors-00001-of-00002.safetensors": "26a93f066e1916adb13453dae5a0c707c0fbc71299ed98779571a907b8e74c61",
+      "model.safetensors-00002-of-00002.safetensors": "cb544bd9bfae93dc59b0f22b292f5933573854a7f9b97835c67060d7d910e188",
+      "model.safetensors.index.json": "cf3f798ee02ba45f9622aa8892a47369ab667d0afbf154ee7c2212de42e6302d",
+      "preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+      "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+      "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+      "video_preprocessor_config.json": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+      "vocab.json": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+    },
+    "converter": {
+      "url": "https://codeload.github.com/ggml-org/llama.cpp/zip/223a76a1f31bb95728a96ea5278a11c5f469a9c3",
+      "sha256": "02227d6d4ad5a0ad02f9ffca1b3c10ec6340594d44e3aa485bc7852e7ea67284",
+      "bytes": 44942311,
+      "path": "llama-b13565.zip"
+    },
+    "sizes": {
+      "chat_template.jinja": 7756,
+      "config.json": 3161,
+      "merges.txt": 3353259,
+      "model.safetensors-00001-of-00002.safetensors": 5329398688,
+      "model.safetensors-00002-of-00002.safetensors": 3990429408,
+      "model.safetensors.index.json": 76196,
+      "preprocessor_config.json": 390,
+      "tokenizer.json": 12807982,
+      "tokenizer_config.json": 16710,
+      "video_preprocessor_config.json": 385,
+      "vocab.json": 6722759
+    }
+  }
+}

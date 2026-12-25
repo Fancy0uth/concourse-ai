@@ -1,0 +1,24 @@
+{
+  "5000": {
+    "bytes": 24925,
+    "sha256": "3b9303672ad49dab1b224a517ab568c17d2c4299a62a44f5488d53ac4f9d77bc",
+    "sizes": "S M L XL 2XL 3XL 4XL 5XL"
+  },
+  "BC3001": {
+    "bytes": 22024,
+    "sha256": "60de4547bbe94a3b4bba19a512ecdf1fa1ad4d029b6ff4da3f70fa4bd258a098",
+    "sizes": "XS S M L XL 2XL 3XL 4XL 5XL"
+  },
+  "JST56": {
+    "bytes": 22903,
+    "sha256": "8eef7bc36e2f7bea9198675653f85cf24a20750207e466a2de9aea9a8889900f",
+    "sizes": "XS S M L XL 2XL 3XL 4XL",
+    "jacket": true
+  },
+  "JST70": {
+    "bytes": 22869,
+    "sha256": "35977d95f0df09ea4ae1ea6e67f44c02e95865534ec559d750bf7f23390d4e1f",
+    "sizes": "XS S M L XL 2XL 3XL 4XL 5XL 6XL",
+    "jacket": true
+  }
+}

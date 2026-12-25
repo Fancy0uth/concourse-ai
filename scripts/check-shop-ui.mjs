@@ -1,0 +1,75 @@
+import { scanCode } from './scan-qr.mjs';
+import assert from 'node:assert/strict';
+import { join } from 'node:path';
+import { chromium } from 'playwright';
+import { chrome, testServer } from './test-server.mjs';
+
+const t = await testServer();
+const evidence = process.env.LIVEX_EVIDENCE;
+const shot = async (page, name) => {
+  if (evidence) await page.screenshot({ path: join(evidence, name + '.png'), fullPage: true });
+};
+const btn = (p, name) => p.getByRole('button', { name, exact: true });
+const errors = [];
+let browser;
+try {
+  await t.start();
+  browser = await chromium.launch({ executablePath: chrome, headless: true });
+  const page = async width => {
+    const p = await browser.newPage({ viewport: { width, height: 917 } });
+    p.on('pageerror', e => { errors.push(e.message); console.log(e.message); });
+    p.setDefaultTimeout(7500);
+    return p;
+  };
+  const k = await page(1440), m = await page(390), a = await page(1440);
+  await k.goto(t.base + '/?kiosk');
+  await btn(k, '门店选购').click();
+  await k.getByLabel('门店商品').selectOption('PUMA-VN3-42');
+  await k.getByRole('button', { name: '42 · 余 3' }).click();
+  await btn(k, '加入购物车').click();
+  await btn(k, '生成购买码').waitFor();
+  await btn(k, '购物车').click();
+  await btn(k, '生成购买码').click();
+  const link = await scanCode(k, '订单购买二维码', '在新标签页确认订单');
+  await shot(k, 'shop-cart');
+  await m.goto(link);
+  await m.getByText(/可选会员优惠/).click();
+  assert.equal(await btn(m, '确认入会').isEnabled(), false);
+  await m.getByRole('checkbox', { name: /我同意加入/ }).check();
+  await btn(m, '确认入会').click();
+  await m.getByRole('checkbox', { name: /使用会员/ }).check();
+  await btn(m, '复核价格和库存').click();
+  await m.getByText('¥869', { exact: true }).waitFor();
+  await shot(m, 'shop-mobile');
+  assert.ok(await m.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+  await m.reload();
+  await m.getByText('¥869', { exact: true }).waitFor();
+  assert.ok(await m.getByRole('checkbox', { name: /使用会员/ }).isChecked());
+  await btn(m, '测试拒付').click();
+  await m.getByText(/测试支付被拒/).waitFor();
+  await btn(m, '取消本次支付').click();
+  await m.getByText(/已取消本次确认/).waitFor();
+  await btn(m, '确认沙盒支付').click();
+  await m.getByLabel('订单回执').waitFor();
+  await m.reload();
+  const id = (await m.getByLabel('订单回执').innerText()).match(/LX-[A-F0-9]{16}/)[0];
+  await shot(m, 'shop-receipt');
+  await btn(m, '退出并注销').click();
+  await btn(m, '退出并注销').waitFor({ state: 'detached' });
+  await k.getByLabel('门店购物').waitFor({ state: 'detached' });
+  await a.goto(t.base);
+  await btn(a, 'Agent Studio 中台').click();
+  await btn(a, '库存与对账').click();
+  await a.getByText(/库存流水一致/).waitFor();
+  await a.getByText(id).click();
+  await shot(a, 'shop-ledger');
+  await a.getByLabel('可售数').fill('7');
+  await btn(a, '保存调整').click();
+  await a.getByText(/现有 7 件/).waitFor();
+  assert.equal((await t.api('shop/report')).orders, 1);
+  assert.deepEqual(errors, []);
+  console.log('Browser passed selection, QR, consent, discount, retry, receipt reload, reconciliation, stock adjustment');
+} catch (err) {
+  for (const [i, context] of (browser?.contexts() || []).entries()) await shot(context.pages()[0], 'failed-shop-' + i);
+  throw err;
+} finally { await browser?.close(); await t.close(); }

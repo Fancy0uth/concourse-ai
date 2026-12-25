@@ -1,0 +1,114 @@
+.lx-call-layout {
+  display: grid;
+  grid-template-columns: minmax(350px, 0.88fr) minmax(0, 1.22fr);
+  gap: 18px;
+  align-items: start;
+}
+.lx-call-layout .lx-thread {
+  min-height: 414px;
+  max-height: calc(100dvh - 212px);
+}
+.lx-call-layout .lx-keypad {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+}
+.lx-keypad button {
+  display: grid;
+  gap: 3px;
+  place-items: center;
+  align-content: center;
+  min-height: 84px;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  padding: 9px 4px;
+}
+.lx-keypad button strong {
+  font: 600 23px/1.2 var(--head);
+}
+.lx-keypad button:enabled:hover {
+  background: var(--tint);
+  border-color: var(--brand);
+  color: var(--brand);
+}
+.lx-keypad button:enabled:active {
+  background: #cae8df;
+}
+.lx-meter,
+.lx-segments {
+  height: 10px;
+  border-radius: 5px;
+  background: #ecf1ef;
+  display: flex;
+  overflow: hidden;
+}
+.lx-meter span,
+.lx-segments i,
+.lx-legend i {
+  background: var(--brand);
+}
+.lx-legend {
+  gap: 8px 15px;
+  font-size: 13px;
+}
+.lx-legend span {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  color: var(--muted);
+}
+.lx-legend i {
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+}
+.lx-legend b {
+  color: var(--ink);
+}
+.lx-segments i:nth-child(2),
+.lx-legend span:nth-child(2) i {
+  background: #6d86c6;
+}
+.lx-segments i:nth-child(3),
+.lx-legend span:nth-child(3) i {
+  background: #d88c50;
+}
+.lx-segments i:nth-child(4),
+.lx-legend span:nth-child(4) i {
+  background: #bfcac5;
+}
+.lx-ledger {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--line);
+  overflow: hidden;
+}
+.lx-ledger > div {
+  display: grid;
+  gap: 7px;
+  padding: 17px 18px;
+  background: #fbfcfb;
+}
+.lx-ledger b {
+  font: 600 clamp(18px, 1.4vw, 24px) / 1.3 var(--head);
+  letter-spacing: -0.025em;
+}
+@media (max-width: 860px) {
+  .lx-ledger {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .lx-ledger > div {
+    padding: 12px;
+  }
+  .lx-call-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lx-call-layout .lx-thread {
+    max-height: 75dvh;
+    min-height: 310px;
+  }
+}

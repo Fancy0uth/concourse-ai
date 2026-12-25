@@ -1,0 +1,41 @@
+.lx-venue-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(275px, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.lx-venue-empty {
+  display: grid;
+  justify-items: center;
+  padding: 56px 24px;
+  gap: 16px;
+  text-align: center;
+}
+.lx-venue-layout small {
+  display: block;
+  color: #63766f;
+  line-height: 1.6;
+}
+.lx-venue-paths {
+  max-height: 65vh;
+  overflow: auto;
+}
+.lx-venue-paths label,
+.lx-venue-notice {
+  border-top: 1px solid #e6ebe9;
+  padding: 12px 0;
+  line-height: 1.6;
+}
+.lx-venue-node {
+  padding: 14px;
+  background: #eff7f4;
+  border-radius: 10px;
+}
+@media (max-width: 900px) {
+  .lx-venue-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lx-venue-paths {
+    max-height: 45vh;
+  }
+}

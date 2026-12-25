@@ -1,0 +1,84 @@
+.lx-connector-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 245px), 1fr));
+  gap: 14px;
+}
+.lx-connector {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  align-items: stretch;
+  gap: 7px;
+}
+.lx-connector:hover {
+  border-color: #95bcae;
+  box-shadow: 0 4px 16px #15382808;
+}
+.lx-connector .lx-channel-icon {
+  height: 34px;
+  width: 34px;
+}
+.lx-connector h2 {
+  font-size: 16px;
+  margin-top: 5px;
+}
+.lx .lx-connector p {
+  font-size: 13px;
+  margin-top: 0;
+  margin-bottom: 6px;
+}
+.lx-connector > .lx-between:last-child {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid #eaf0ec;
+  gap: 4px;
+}
+.lx-connector > .lx-between:last-child svg {
+  width: 15px;
+  height: 15px;
+  color: var(--faint);
+}
+.lx-knowledge > button {
+  display: flex;
+  gap: 13px;
+  padding: 18px 20px;
+  align-items: center;
+  text-align: left;
+  width: 100%;
+  border-bottom: 1px solid var(--line);
+}
+.lx-knowledge > button:last-child {
+  border: 0;
+}
+.lx-knowledge > button:hover {
+  background: #f5faf7;
+}
+.lx-knowledge small {
+  display: block;
+  margin-top: 3px;
+}
+.lx-upload {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 25px;
+  gap: 7px;
+  cursor: pointer;
+  border: 1px dashed #8bb7a4;
+  border-radius: 12px;
+  color: var(--brand);
+  background: #f0faf5;
+  position: relative;
+}
+.lx-upload input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+}
+.lx-upload:focus-within {
+  outline: 3px solid #15795e;
+}

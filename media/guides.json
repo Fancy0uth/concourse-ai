@@ -1,0 +1,14 @@
+[
+  {"id":"lan","name":"小岚","role":"航站迎宾","cut":"classic","skin":"ffccb1","hair":"261a27","jacket":"102c49","trim":"174574","accent":"2ac5c8","uniform":"scarf","glasses":"none","jaw":1,"makeup":1},
+  {"id":"zhu","name":"青竹","role":"户外导览","cut":"cap","skin":"e9a57d","hair":"382633","jacket":"124b42","trim":"287662","accent":"e0eb8b","uniform":"crew","glasses":"none","jaw":1.035,"makeup":0.25},
+  {"id":"ning","name":"向宁","role":"生活顾问","cut":"bob","skin":"ffceb0","hair":"76392f","jacket":"8e3945","trim":"b04856","accent":"ffca96","uniform":"knit","glasses":"gold","jaw":0.964,"makeup":0.82},
+  {"id":"bo","name":"阿柏","role":"技术服务","cut":"sweep","skin":"efb38f","hair":"1c2434","jacket":"26334a","trim":"415571","accent":"77c9dd","uniform":"tie","glasses":"ink","jaw":1.053,"makeup":0.08},
+  {"id":"mi","name":"米夏","role":"陈列顾问","cut":"curls","skin":"ad6e4c","hair":"261927","jacket":"793549","trim":"c35c42","accent":"ffbd65","uniform":"crew","glasses":"none","jaw":1.014,"makeup":0.87},
+  {"id":"zhou","name":"文舟","role":"展览讲解","cut":"part","skin":"ebb799","hair":"636379","jacket":"293650","trim":"4e5278","accent":"dac69a","uniform":"tie","glasses":"gold","jaw":1.032,"makeup":0.21},
+  {"id":"lin","name":"小林","role":"场馆接待","cut":"bun","skin":"ffceb6","hair":"382633","jacket":"1e525e","trim":"286776","accent":"e6a058","uniform":"scarf","glasses":"none","jaw":0.98,"makeup":0.9},
+  {"id":"ran","name":"苒苒","role":"潮流搭配","cut":"fringe","skin":"fbc3a2","hair":"332247","jacket":"522e73","trim":"78509f","accent":"e2b8f4","uniform":"knit","glasses":"none","jaw":1,"makeup":0.88},
+  {"id":"chen","name":"星辰","role":"赛事助手","cut":"spikes","skin":"c98b63","hair":"2c2030","jacket":"13295f","trim":"3166b6","accent":"f1df7b","uniform":"headset","glasses":"none","jaw":1.041,"makeup":0.15},
+  {"id":"ying","name":"映雪","role":"酒店礼宾","cut":"wave","skin":"f5b396","hair":"77362a","jacket":"633353","trim":"a5567a","accent":"ffcba6","uniform":"scarf","glasses":"none","jaw":0.977,"makeup":0.94},
+  {"id":"mu","name":"沐沐","role":"客户服务","cut":"braid","skin":"ab6649","hair":"2f2028","jacket":"183f4f","trim":"138373","accent":"a4ede9","uniform":"headset","glasses":"gold","jaw":0.99,"makeup":0.71},
+  {"id":"xu","name":"晨旭","role":"活动主持","cut":"crop","skin":"f2bc96","hair":"593127","jacket":"a13e29","trim":"e06a3f","accent":"ffdd98","uniform":"crew","glasses":"ink","jaw":1.057,"makeup":0.1}
+]

@@ -1,0 +1,127 @@
+.lx-find {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #1258b0;
+  font-size: 13px;
+  font-weight: 600;
+  min-height: 36px;
+}
+.lx-finder {
+  width: min(420px, 94vw);
+  max-height: 92dvh;
+  overflow: auto;
+  margin: auto;
+  inset: 0;
+  position: fixed;
+  border: none;
+  border-radius: 20px;
+  padding: 22px;
+  background: #fff;
+  color: #18293c;
+  font-size: 14px;
+  line-height: 1.6;
+  box-shadow: 0 24px 80px #06142c38;
+}
+.lx-finder::backdrop {
+  background: rgb(6 20 44/0.57);
+}
+.lx-finder .finder-header,
+.lx-finder .finder-choice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.lx-finder .finder-header strong {
+  font-size: 18px;
+}
+.lx-finder .finder-header button {
+  padding: 6px;
+}
+.lx-finder p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #50627a;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+.lx-finder p[role='status'] {
+  color: #15457c;
+}
+.lx-finder video:not([hidden]) {
+  display: block;
+  margin: auto;
+  max-height: 39dvh;
+  max-width: 100%;
+  border-radius: 12px;
+  background: #0d1827;
+}
+.lx-finder .finder-check {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  font-size: 13px;
+  min-height: 38px;
+}
+.lx-finder .finder-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 10px 0;
+}
+.lx-finder .finder-buttons button,
+.lx-finder .finder-buttons label,
+.lx-finder .finder-choice {
+  font-size: 14px;
+  border: 1px solid #d7e0ed;
+  border-radius: 10px;
+  padding: 10px 12px;
+  min-height: 44px;
+  position: relative;
+  cursor: pointer;
+}
+.lx-finder .finder-buttons button,
+.lx-finder .finder-buttons label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.lx-finder .finder-buttons .primary {
+  background: #1558c0;
+  color: #fff;
+  border-color: #1558c0;
+}
+.lx-finder .finder-buttons label:focus-within {
+  outline: 3px solid #b5d6ff;
+}
+.lx-finder input[type='file'] {
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  position: absolute;
+  inset: 0;
+  cursor: pointer;
+}
+.lx-finder .finder-choice {
+  width: 100%;
+  background: #f2f7ff;
+  text-align: left;
+  color: #1657ab;
+  margin-bottom: 5px;
+}
+.lx-finder .finder-choice span {
+  color: #1e2e41;
+  overflow-wrap: anywhere;
+  min-width: 0;
+  flex: 1;
+}
+.lx-finder .finder-choice small {
+  display: block;
+  color: #55657d;
+}
+.lx-finder .finder-cancel {
+  font-size: 13px;
+  color: #526079;
+  min-height: 36px;
+}

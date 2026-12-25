@@ -1,0 +1,29 @@
+{
+  "version":1,
+  "name":"云岸展馆",
+  "sample":true,
+  "floors":[{"id":1,"name":"1F 入口"},{"id":2,"name":"2F 论坛"}],
+  "nodes":[
+    {"id":"kiosk","name":"接待屏","floor":1,"x":15,"y":82},
+    {"id":"atrium","name":"中庭","floor":1,"x":15,"y":46},
+    {"id":"north","name":"北展厅","floor":1,"x":65,"y":46,"destination":true,"zone":"北翼","aliases":["北厅","展厅"],"enName":"North Hall"},
+    {"id":"shop","name":"南展厅","floor":1,"x":65,"y":82,"destination":true,"zone":"南翼","type":"retail","aliases":["南厅","展厅"],"enName":"South Hall"},
+    {"id":"lift","name":"观景电梯","floor":2,"x":15,"y":46},
+    {"id":"stairs","name":"东楼梯","floor":2,"x":65,"y":46},
+    {"id":"forum","name":"云端会场","floor":2,"x":65,"y":18,"destination":true,"zone":"论坛区","aliases":["主论坛"],"enName":"Main Forum"}
+  ],
+  "edges":[
+    {"id":"entry","from":"kiosk","to":"atrium","meters":25},
+    {"id":"north-aisle","from":"atrium","to":"north","meters":33},
+    {"id":"south-aisle","from":"kiosk","to":"shop","meters":22},
+    {"id":"direct","from":"shop","to":"north","meters":16,"oneWay":true},
+    {"id":"elevator","from":"atrium","to":"lift","meters":5,"kind":"lift"},
+    {"id":"east","from":"north","to":"stairs","meters":7,"kind":"stairs"},
+    {"id":"upper","from":"lift","to":"stairs","meters":35},
+    {"id":"west","from":"stairs","to":"forum","meters":12}
+  ],
+  "zones":[
+    {"floor":1,"name":"演示区","x":26,"y":53,"width":29,"depth":21,"height":3},
+    {"floor":2,"name":"会场","x":19,"y":7,"width":34,"depth":28,"height":4}
+  ]
+}
